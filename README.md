@@ -17,6 +17,8 @@
 
 [User Watching (v3)](https://github.com/Camyza/lorekeeper/tree/extension/user-watching-v3)
 
+[Prompt Dice Roller](https://github.com/Camyza/lorekeeper/tree/extension/prompt-dice-roller-v3)
+
 ### By others that I ported for v3
 [Criteria Rewards (v3)](https://github.com/Camyza/lorekeeper/tree/extension/criteria-rewards-v3), thanks to Newt and Moif.
 
