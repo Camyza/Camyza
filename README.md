@@ -19,7 +19,7 @@
 
 [Prompt Dice Roller (v3)](https://github.com/Camyza/lorekeeper/tree/extension/prompt-dice-roller-v3)
 
-[Embed Videos (v3)](https://github.com/Camyza/lorekeeper/tree/extension/embed-videos-v3), thanks to https://github.com/BenSampo/laravel-embed) 
+[Embed Videos (v3)](https://github.com/Camyza/lorekeeper/tree/extension/embed-videos-v3), thanks to https://github.com/BenSampo/laravel-embed
 
 ### By others that I updated for v3
 [Character Folders](https://github.com/Camyza/lorekeeper/tree/tree/extension/v3/newt/character-folders), thanks to Newt
