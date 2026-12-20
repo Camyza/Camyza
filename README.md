@@ -19,10 +19,24 @@
 
 [Prompt Dice Roller (v3)](https://github.com/Camyza/lorekeeper/tree/extension/prompt-dice-roller-v3)
 
+[Embed Videos (v3)](https://github.com/Camyza/lorekeeper/tree/extension/embed-videos-v3), thanks to https://github.com/BenSampo/laravel-embed) 
+
 ### By others that I updated for v3
-[Criteria Rewards (v3)](https://github.com/Camyza/lorekeeper/tree/extension/criteria-rewards-v3), thanks to Newt and Moif.
+[Character Folders](https://github.com/Camyza/lorekeeper/tree/tree/extension/v3/newt/character-folders), thanks to Newt
 
+[Criteria Rewards](https://github.com/Camyza/lorekeeper/tree/tree/extension/v3/newt/criteria-rewards), thanks to Newt and Moif.
 
+[Featured Character](https://github.com/Camyza/lorekeeper/tree/tree/extension/v3/newt/featured-character), thanks to Newt
+
+[Mini Clock](https://github.com/Camyza/lorekeeper/tree/tree/extension/v3/newt/mini-clock), thanks to Newt
+
+[ModMail](https://github.com/Camyza/lorekeeper/tree/tree/extension/v3/newt/mod-mail), thanks to Newt
+
+[Raffle Options](https://github.com/Camyza/lorekeeper/tree/tree/extension/v3/newt/raffle-options), thanks to Newt
+
+[User IPs](https://github.com/Camyza/lorekeeper/tree/tree/extension/v3/newt/user-ips), thanks to Newt.
+
+[Weather](https://github.com/Camyza/lorekeeper/tree/tree/extension/v3/newt/weather), thanks to Supercool and Newt.
 
 <!--
 **Camyza/Camyza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
